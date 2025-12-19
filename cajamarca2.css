@@ -1,0 +1,253 @@
+/* Fuentes personalizadas */
+@font-face {
+    font-family:"Long_Shot";
+    src: url("Long_Shot.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family:"calvera";
+    src: url("Calvera.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Reset general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "calvera", Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #f5e9d3, #c2a36c); /* colores cálidos andinos */
+    color: #333;
+    max-width: 100%;
+    min-height: 100vh;
+}
+
+/* Header */
+#encabezado {
+    background-color: #6d4c41;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid #8d6e63;
+}
+
+.titulo {
+    font-family: "Long_Shot";
+    font-size: 48px;
+}
+
+.subtitulo {
+    font-family: "Long_Shot";
+    font-size: 20px;
+    font-style: italic;
+}
+
+/* Navegación horizontal */
+.menu-horizontal {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+.menu-horizontal > li > a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+.menu-horizontal > li > a:hover {
+    background-color: #8d6e63;
+    border-radius: 5px;
+}
+
+/* Main cuadrícula */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Tarjetas */
+.cuadricula {
+    display: flex;
+    flex-wrap: wrap; /* Permite que las tarjetas se ajusten */
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.caja_interna {
+    flex: 1 1 calc(50% - 20px); /* Ocupa la mitad del contenedor menos el gap */
+    max-width: 400px;            /* No crece demasiado */
+    background-color: #fff8f0;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.caja_interna:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+.nombre_producto {
+    font-family: "Long_Shot";
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.caja_interna img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Vista detalle */
+.detalle {
+    display: none;
+    width: 100%;
+    max-width: 800px;
+    background-color: #fff8f0;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    margin: 0 auto;
+    flex-direction: column;
+}
+
+.detalle img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.detalle-titulo {
+    font-family: "Long_Shot";
+    font-size: 32px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.seccion {
+    margin-bottom: 15px;
+}
+
+#info-adicional {
+    font-size: 18px;
+    color: #6d4c41;
+    text-align: center;
+}
+
+/* Botones detalle */
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.boton {
+    padding: 10px 20px;
+    font-family: "calvera";
+    font-size: 16px;
+    background-color: #6d4c41;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #8d6e63;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #6d4c41;
+    color: #fff;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Botones de detalle (anterior, volver, siguiente) */
+.boton-detalle {
+    padding: 12px 25px;
+    font-family: "calvera";
+    font-size: 16px;
+    background-color: #6d4c41;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    position: relative;
+}
+
+/* Hover: cambio de color, sombra y elevación */
+.boton-detalle:hover {
+    background-color: #8d6e63;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+/* Click: efecto de pulsación */
+.boton-detalle:active {
+    transform: translateY(1px) scale(0.98);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Brillo sutil al pasar el mouse */
+.boton-detalle::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 70%);
+    transform: scale(0);
+    transition: transform 0.5s ease;
+    border-radius: 50%;
+}
+
+.boton-detalle:hover::after {
+    transform: scale(1);
+}
+
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .caja_interna {
+        flex: 1 1 100%; /* Una tarjeta por fila */
+    }
+    .detalle img {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .caja_interna {
+        flex: 1 1 100%; /* Sigue ocupando todo el ancho en móviles */
+    }
+}

@@ -1,0 +1,92 @@
+{
+    "comidas": [
+        {
+            "titulo": "Cuy con papas",
+            "imagen": "cuy-frito.jpg",
+            "info": "Plato típico de Cajamarca",
+            "descripcion": "Delicioso cuy acompañado de papas y salsa criolla."
+        },
+        {
+            "titulo": "Caldo verde",
+            "imagen": "sopa-verde.jpg",
+            "info": "Sopa tradicional",
+            "descripcion": "plato típico de la región, a base de verduras, culantro, paico, huacatay, papa y queso fresco serrano."
+        },
+        {
+            "titulo": "Chicharrón con mote",
+            "imagen": "chicharron-con-mote.jpg",
+            "info": "Plato tradicional",
+            "descripcion": "Consiste en trozos de cerdo frito, acompañado de mote, que es maíz cocido, una salsa criolla o zarza y rocoto molido a batán."
+        },
+        {
+            "titulo": "Frito cajamarquino",
+            "imagen": "frito-cajamarquino.jpg",
+            "info": "Plato típico",
+            "descripcion": "menudencia de cerdo frita (como mondongo y lonja), aderezada con ajo, cebolla y azafrán, servida sobre una base de papa sancochada y deshecha, similar a un puré, y tradicionalmente acompañada por una porción de ceviche de pescado y su leche de tigre."
+        }
+    ],
+    "hoteles": [
+    {
+        "titulo": "Hotel Costa del Sol",
+        "imagen": "hotel-costa-del-sol.jpg",
+        "info": "Ubicación céntrica",
+        "descripcion": "Hotel informal, ubicado junto a la catedral de Santa Catalina y frente a la plaza de Armas de Cajamarca, se encuentra a 4 km del jardín de las Hortensias y del aeropuerto Mayor General FAP Armando Revoredo Iglesias."
+    },
+    {
+        "titulo": "Hotel El Portal",
+        "imagen": "hotel-el-portal.jpg",
+        "info": "Vista panorámica",
+        "descripcion": "Hotel informal, ubicado en un edificio colonial español, se encuentra a 2 minutos a pie de la catedral de Cajamarca en la plaza de Armas del mismo nombre."
+    },
+    {
+        "titulo": "Hotel Continental",
+        "imagen": "hotel-continental.jpg",
+        "info": "Ubicación céntrica",
+        "descripcion": "Alojamiento céntrico, de 3 o 4 estrellas según la fuente, que destaca por su hospitalidad, comodidad y fusión de historia y modernidad, ofreciendo restaurante, bar, WiFi gratis, servicio de habitaciones y traslados al aeropuerto."
+    },
+    {
+        "titulo": "Casa Andina Standard Cajamarca",
+        "imagen": "hotel-casa-andinaa.jpg",
+        "info": "Hotel moderno",
+        "descripcion": "Hotel moderno con habitaciones cómodas, restaurante, gimnasio y fácil acceso a la ciudad y principales atracciones."
+    },
+    {
+        "titulo": "Hotel San Agustin",
+        "imagen": "hotel-san-agustin.jpg",
+        "info": "Acogedor y tranquilo",
+        "descripcion": "destaca por su estilo colonial y confort, ubicado cerca del centro histórico, ofreciendo habitaciones acogedoras, buen servicio, Wi-Fi, y a menudo incluye desayuno; es una opción que combina la herencia arquitectónica con comodidades modernas para una experiencia placentera en la ciudad."
+    }
+],
+"turismo": [
+    {
+        "titulo": "Baños del Inca",
+        "imagen": "banos-del-inca.jpg",
+        "info": "Aguas termales",
+        "descripcion": "famoso complejo turístico de aguas termales con propiedades medicinales, históricamente utilizado por la élite inca, incluyendo al Inca Atahualpa, y hoy ofrece pozas privadas y piscinas para relajación y terapia, con infraestructura moderna y servicios complementarios como restaurantes y hospedaje, siendo un gran atractivo cultural y de salud en la región."
+    },
+    {
+        "titulo": "Cumbemayo",
+        "imagen": "cumbemayo.jpg",
+        "info": "Sitio arqueológico",
+        "descripcion": "fascinante sitio arqueológico cerca de Cajamarca, Perú, famoso por su acueducto preincaico de ingeniería hidráulica excepcional (considerado uno de los más antiguos de América) y su bosque de piedras natural con formaciones rocosas únicas llamadas Los Frailones."
+    },
+    {
+        "titulo": "Ventanillas de Otuzco",
+        "imagen": "ventanillas-de-otuzco.jpg",
+        "info": "Necrópolis preinca",
+        "descripcion": "son un impresionante sitio arqueológico preincaico cerca de Cajamarca, Perú, que consiste en cientos de nichos funerarios tallados en farallones rocosos, parecidos a pequeñas ventanas, usados para enterrar a los muertos por la cultura Cajamarca hace unos 2000 años."
+    },
+    {
+        "titulo": "Iglesia de San Francisco",
+        "imagen": "iglesia-san-francisco.jpg",
+        "info": "Arquitectura colonial",
+        "descripcion": "El Templo de San Francisco o Iglesia de San Francisco es un edificación religiosa de culto católico bajo la advocación de San Francisco en la ciudad de Cajamarca, en el departamento de Cajamarca,."
+    },
+    {
+        "titulo": "La Collpa",
+        "imagen": "parque-la-collpa.jpg",
+        "info": "Parque natural",
+        "descripcion": "es una antigua hacienda lechera famosa por su singular \"Llamado de las Vacas\" a las 4:30 p.m., donde las reses acuden por nombre al ordeño, además de ofrecer hermosos paisajes, una laguna y arquitectura colonial con capilla."
+    }
+]
+}

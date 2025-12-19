@@ -1,0 +1,90 @@
+/* Fondo general */
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f5e9d3, #c2a36c);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor principal */
+.login-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    width: 340px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    border-top: 6px solid #8d6e63;
+}
+
+/* Título */
+h1 {
+    color: #6d4c41;
+    margin-bottom: 5px;
+}
+
+/* Subtítulo */
+.login-container p {
+    font-size: 14px;
+    color: #7a7a7a;
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+input {
+    width: 90%;
+    padding: 11px;
+    margin-top: 12px;
+    border-radius: 10px;
+    border: 1px solid #d7ccc8;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #8d6e63;
+    box-shadow: 0 0 5px rgba(141, 110, 99, 0.5);
+}
+
+/* Botón */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    background: linear-gradient(135deg, #8d6e63, #6d4c41);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #6d4c41, #5d4037);
+    transform: scale(1.03);
+}
+
+/* Mensajes */
+.mensaje {
+    margin-top: 14px;
+    font-size: 14px;
+    display: none;
+}
+
+.error {
+    color: #c62828;
+}
+
+.success {
+    color: #2e7d32;
+}
+
+/* Iconos temáticos */
+.food-icons {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
